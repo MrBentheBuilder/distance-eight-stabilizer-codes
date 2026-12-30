@@ -1,0 +1,18 @@
+143 102 rank, witness, commutation, distinct fixed basis spans PASS
+147 106 rank, witness, commutation, distinct fixed basis spans PASS
+146 105 rank, witness, commutation, distinct fixed basis spans PASS
+PASS n=143 q=1352836485 w=[0, 0, 0, 0, 0, 0, 0, 0]
+149 107 rank, witness, commutation, distinct fixed basis spans PASS
+PASS n=146 q=1471272660 w=[0, 0, 0, 0, 0, 0, 0, 0]
+153 111 rank, witness, commutation, distinct fixed basis spans PASS
+PASS n=147 q=1512427140 w=[0, 0, 0, 0, 0, 0, 0, 0]
+155 113 rank, witness, commutation, distinct fixed basis spans PASS
+PASS n=149 q=1597320081 w=[0, 0, 0, 0, 0, 0, 0, 0]
+157 115 rank, witness, commutation, distinct fixed basis spans PASS
+PASS n=153 q=1777775850 w=[0, 0, 0, 0, 0, 0, 0, 0]
+161 119 rank, witness, commutation, distinct fixed basis spans PASS
+PASS n=155 q=1873532430 w=[0, 0, 0, 0, 0, 0, 0, 0]
+163 121 rank, witness, commutation, distinct fixed basis spans PASS
+PASS n=157 q=1973106135 w=[0, 0, 0, 0, 0, 0, 0, 0]
+PASS n=161 q=2184106680 w=[0, 0, 0, 0, 0, 0, 0, 0]
+PASS n=163 q=2295737640 w=[0, 0, 0, 0, 0, 0, 0, 0]

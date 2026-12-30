@@ -1,0 +1,340 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=0.96in,top=0.99in,bottom=1in,headheight=15pt,headsep=17pt,footskip=30pt]{geometry}
+\usepackage{amsmath,amssymb,booktabs,xcolor,fancyhdr,hyperref}
+\definecolor{ink}{HTML}{132D42}
+\definecolor{sea}{HTML}{03675F}
+\hypersetup{pdftitle={Sharp length bounds for two families of binary stabilizer codes of distance eight},pdfauthor={MrBentheBuilder},colorlinks=true,linkcolor=sea,urlcolor=sea,citecolor=sea}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
+\setlength{\emergencystretch}{1em}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{sea}QUANTUM CODES\quad / \quad RESEARCH PREPRINT}
+\fancyhead[R]{\small\sffamily\color{ink}30 December 2026}
+\fancyfoot[L]{\small\sffamily\color{ink}MrBentheBuilder \quad / \quad Binary stabilizer codes}
+\fancyfoot[R]{\small\sffamily\color{sea}\thepage}
+\renewcommand{\headrulewidth}{0.35pt}
+\newcommand{\page}[2]{\clearpage\phantomsection\pdfbookmark[1]{#2}{sec#1}{\sffamily\bfseries\fontsize{18}{21}\selectfont\color{ink}#1\quad #2\par}\vspace{4pt}}
+\newcommand{\sub}[1]{\par\vspace{3pt}{\sffamily\bfseries\large\color{sea}#1\par}}
+\newcommand{\F}{\mathbb F}
+\newcommand{\one}{\mathbf{1}}
+\newcommand{\tr}{\operatorname{Tr}}
+\newcommand{\rad}{\operatorname{rad}}
+\newcommand{\wt}{\operatorname{wt}}
+\newcommand{\rk}{\operatorname{rank}}
+\newcommand{\done}{\hfill$\square$}
+\newcommand{\src}[2]{\href{#1}{#2}}
+\newcommand{\co}[1]{[\![#1]\!]}
+\renewcommand{\baselinestretch}{1.05}
+
+\newcommand{\B}{\mathbb F_2}
+\newcommand{\dd}{\Delta}
+\newcommand{\pair}[1]{\langle #1\rangle}
+\begin{document}
+\phantomsection\pdfbookmark[1]{Summary}{summary}
+{\sffamily\bfseries\fontsize{24}{27}\selectfont\color{ink}Sharp length bounds for two families of binary stabilizer codes of distance eight\par}
+\vspace{8pt}
+{\sffamily\large MrBentheBuilder\quad\textcolor{sea}{Independent Researcher}\par}
+\vspace{10pt}
+\sub{Abstract}
+How many field elements can serve as sites when binary stabilizer checks come from prescribed low-degree functions? For $q=2^m$, $m\ge8$, let $D$ be the binary span of the component checks of $x,x^3$ and let $A$ add $1,x^5$. On subsets of $\F_q^*$, every isotropic space between $D\times D$ and $A\times A$ giving distance at least eight has at most $q-32$ sites. At equality at least $5m+1$ independent checks are necessary. A Steane enlargement attains both bounds. The converse permits arbitrary couplings and does not assume purity.
+
+At $m=8$ a finite calculation characterizes all attaining site sets as complements of binary linear five-spaces and rules out lengths 217 through 223 in that model. In a second model, with both affine check blocks required and quadratic rows allowed, a deleted four-flat forces a logical operator on at most seven sites. This gives a sharp upper bound of 232 on proper subsets of the eight-dimensional cube under a projection condition. The entire cube is admissible.
+
+\sub{Selected certificates}
+\begin{center}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Construction & Sites & Checks & Logical qubits\\\midrule
+Nonzero model at equality &224&41&183\\
+Affine model, proper subset &232&42&190\\
+Affine model, six cube checks per half &224&40&184\\
+Same checks on the full cube &256&40&216\\
+\bottomrule
+\end{tabular}
+\end{center}
+All four have exact distance eight and are pure. The 40-check construction illustrates why the first bound needs its hypotheses. This manuscript makes no unrestricted optimality or priority claim. Its comparison section corrects attribution for seven parameters in an earlier report.
+
+\vfill
+{\small\sffamily\color{sea}Version 1.0.0 \quad / \quad CC BY 4.0 for paper and data, MIT for code\par}
+
+\page{1}{Two evaluation models}
+A binary Pauli modulo phase is a pair $(a,b)\in\B^n\times\B^n$ with weight $w(a,b)$ equal to its union support size. Its symplectic product with $(u,v)$ is $a\cdot v+b\cdot u$. An isotropic space $S$ of rank $r$ defines a binary stabilizer code with $k=n-r$. Distance is the minimum weight in $S^\perp\setminus S$ for the symplectic perpendicular. Purity to distance eight excludes nonzero stabilizers of weight below eight. Ordinary perpendiculars of single binary spaces use the dot product.
+
+Write $F=\F_q$, $q=2^m$. The notation $[f]$ means the $m$ binary component functions of a field-valued function in any fixed basis. All spaces below are restricted to the selected sites $M$. Set
+\[
+ D=\pair{[x],[x^3]},\qquad A=\pair{D,1,[x^5]},\qquad L=\pair{1,[x]}.
+\]
+Write $Q$ for the space of all Boolean polynomials of degree at most two. All four spaces are contained in $Q$ since Frobenius is binary linear.
+
+\sub{Theorem 1. Nonzero sites}
+Let $m\ge8$, $M\subseteq F^*$ and $D\times D\subseteq S\subseteq A\times A$. If distance is at least eight, then
+\[
+ |M|\le q-32,\qquad |M|=q-32\ \Longrightarrow\ \dim S\ge5m+1.
+\]
+For each binary linear five-space $U\subseteq F$, the set $F\setminus U$ attains both bounds with a pure code of exact distance eight. For $m=8$ these are all site sets attaining the length bound, and no such code exists with $217\le |M|\le223$.
+
+\sub{Theorem 2. Affine checks}
+Let $m=8$, $M\subsetneq F$, $L\times L\subseteq S\subseteq Q\times Q$ and let each half projection of $S$ contain the components of $x^3,x^5$. If distance is at least eight then $|M|\le232$. Equality is attained. Without properness there is a pure $\co{256,216,8}$ code satisfying the same checks.
+
+\sub{What changes between the models}
+The second model forces even length by the constant check in each half. It need not contain $D$ separately in both halves. The first model need not contain the two constant checks. Projection onto one half permits the other half to be nonzero. Neither theorem bounds arbitrary binary stabilizers.
+
+\page{2}{Attainment and the converse strategy}
+A nonzero Boolean polynomial of degree at most $d$ on $m$ variables has weight at least $2^{m-d}$. Differentiate in a variable on which it depends and apply induction to the remaining variables. Each nonzero derivative value forces one nonzero entry in that fibre. Total parity vanishes for $d<m$ by summing monomials.
+
+On $F$ the $3m+1$ defining rows of $A$ are independent. Extending scalars, the components of each power span its Frobenius conjugates by trace duality. The cyclic $m$-bit patterns for $1,3,5$ have disjoint rotation orbits of size $m$ for $m\ge8$. The resulting exponents and zero give independent monomials. On removing at most $b$ sites each nonzero word still has weight at least $q/4-b$. This exceeds seven for $b\le32$, and also for $m=8$, $b\le39$.
+
+\sub{Construction on a complement}
+Remove a linear five-space $U$ from $F$. Products of any two rows of $A$ sum to zero both on $F$ and on $U$ by degree. Take a basis matrix for $D$, put $V=(1,[x^5])$ in row notation and use the check blocks
+\[
+ (D,0),\qquad (0,D),\qquad (V,TV).
+\]
+Choose $T$ on $m+1$ bits with $T,I+T$ invertible, for instance multiplication by an element outside $\B$ in $\F_{2^{m+1}}$. The rows commute and have rank $4m+m+1$. This is Steane enlargement [1].
+
+For a commuting $(a,b)$, all of $a,b,a+b$ annihilate $D$, and $Vb^t=TVa^t$. A nonzero word annihilating $D$ has weight at least five by the vanishing power sums $1,2,3,4$ and the scaled Vandermonde determinant on distinct nonzero sites. If none of the three words vanish, use
+\[
+ 2w(a,b)=\wt(a)+\wt(b)+\wt(a+b)\ge15.
+\]
+Otherwise the nonzero word annihilates $A$ by invertibility, giving power sums $0$ through $6$ by squaring and hence weight at least eight. An affine three-flat in any retained coset of $U$ annihilates $A$ by degree. Its pure $X$ operator has weight eight and is outside $S$ by the preceding weight bound. This proves attainment.
+
+For the converse, the key is to force every extra coefficient direction even if no block form is assumed for $S$. The next two sections prove the required support lemma.
+
+\page{3}{Small supports after arbitrary deletions}
+\textbf{Lemma.} Let $B=F^*\setminus M$ have size at most 31, or at most 38 if $m=8$. For every nonzero $(p,t)\in\B\times F$ there is a subset of $M$ of size at most seven with parity $p$ and power sums $0,0,t$ at exponents $1,3,5$.
+
+If $t=0$, take the seven nonzero points of a binary three-space missing $B$. To extend a good $j$-space for $j=0,1,2$, choose one of its $q/2^j-1\ge63$ nonzero cosets missing $B$. Degree gives the required sums.
+
+For $t\ne0$, seek a six-set of distinct points of $F$ with these moments and three vertices whose pair sums avoid $B$. Translation preserves the three moments for an even set with first sum zero by binomial expansion. For even parity translate the set off $B\cup\{0\}$, excluding at most $6\cdot39<q$ shifts. For odd parity first translate the chosen triangle to have sum zero. Its vertices now equal its pair sums. The remaining triple also has sum zero. Append zero to that triple and translate the resulting four-set off $B\cup\{0\}$. Take its symmetric difference with the good triangle. This gives odd size at most seven with unchanged moments.
+
+\sub{When four does not divide the field degree}
+Here $q\ge512$ and fifth powers permute $F^*$. Let $N_t$ count ordered suitable six-tuples before the triangle requirement. Scaling makes this count constant over $t\ne0$. Let $R_v$ count ordered distinct zero-sum triples with cubic sum $v$. Their form $(a,b,a+b)$ gives $v=ab(a+b)\ne0$ and $\sum R_v=(q-1)(q-2)$.
+
+Translating such triples by $s$ gives sum $s$ and changes their cubic sum by $s^3$. Two triples having equal first and third sums either are disjoint or coincide up to order. After cancelling a common point, the remaining pair has nonzero sum $u$ and cubic sum $v'$, hence product $(v'+u^3)/u$. Disjoint triples cannot also agree at exponent five, by Vandermonde at $0,\ldots,5$. Splitting the tuples into triples and applying Cauchy--Schwarz gives
+\[
+ (q-1)N_t=q\sum_{v\ne0} R_v(R_v-6)\ge q(q-1)(q-2)(q-8).
+\]
+A specified pair of slots with specified bad sum allows at most $6q^2$ tuples. Fix one entry and a third slot. The last triple is unique up to order by applying the same Vandermonde argument to the symmetric difference. Thus the bad incidence count is at most $15\cdot31\cdot6q^2<6N_t$. Some tuple has at least ten good edges and hence a triangle by Mantel's theorem.
+
+\page{4}{The remaining field degrees}
+\sub{When four divides the degree and $m\ge12$}
+Take a primitive cube root $\omega\in F$ and put $\lambda=1+\omega^2$. Seek $c\ne0$ and $u$ satisfying
+\[
+ u^4+u=t c^5/\lambda .
+\]
+The image on the left is exactly the kernel of the relative trace to $\F_4$. Inclusion follows by telescoping. Both spaces have size $q/4$ since the left map has kernel $\F_4$ and the nonzero trace polynomial has degree $q/4$.
+
+Each of the two binary trace components of $t c^5/\lambda$ has degree at most two in $c$. The indicator of their simultaneous vanishing has degree at most four and is one at zero. Thus at least $q/16\ge256$ choices work before exclusions. Exclude zero and all $c$ with $1/c\in B$. If $u/c$ or $(1+u)/c$ equals $b\in B$, substitution and division by $c$ give
+\[
+ b^4 c^3+b=t c^4/\lambda .
+\]
+This removes at most four further choices per $b$, for a total at most $1+5\cdot31$.
+
+For a surviving $c$, form the triangle $\{1,u,1+u\}/c$ and its multiple by $\omega$. They are disjoint since $u\notin\F_4$ and a coincidence would give an equation linear in $u$ over $\F_4$ with nonzero coefficient or an impossible constant equality. The first triangle is good. The two first sums vanish, the cubic sums cancel since $\omega^3=1$, and the fifth sums add to $\lambda(u^4+u)/c^5=t$.
+
+\sub{The eight-bit calculation}
+Use polynomial basis bytes modulo $\mathtt{11d}$ in hexadecimal. Let $K_v$ count suitable six-sets containing $0,1$ for fifth sum $v$. Enumerate $2\le a<b<c<d\le255$ by forming $d=1+a+b+c$ in the field, then test the cubic and fifth sums. Each pair with difference $e$ lies in $K_{t/e^5}$ suitable sets by translation and scaling. There are 128 pairs for every nonzero difference.
+
+For each $t\ne0$, sum the 255 counts and also the largest 38. The resulting pairs are $(2550,612)$ for 204 values of $t$ and $(3030,628)$ for 51 values. In both cases the fraction is below $2/5$. Thus the mean bad-edge count is below six, giving the required triangle. The file \texttt{directions.py} performs this calculation. This completes the lemma.\done
+
+\page{5}{Why the bound holds for every coupling}
+Under the size hypotheses of the lemma, a nonzero row of $A$ on $M$ has weight above seven by Section 2. Consider the coefficient projection of either half of $S$ onto $A/D$. If its image is proper, there is a nonzero functional on the extra rows annihilating that image. Identify its coefficients with $(p,t)$ in the chosen binary basis. The support lemma gives a binary word annihilating $D$ and realizing this functional on the extra rows. A Pauli on the opposite half with that word commutes with $S$, has weight at most seven and cannot belong to $S$. This contradicts distance.
+
+Thus both projections are onto $A$ since both contain $D$. The same argument applies to the sum of the two projections, testing a Pauli with equal halves. In particular
+\[
+ D\perp A\text{ on } M,\qquad \dim S\ge 2\dim D+\dim(A/D)=5m+1.
+\]
+The first conclusion follows by commuting with each uncoupled $D$ block. The second uses the kernel of one coefficient projection. At equality in the rank bound the quotient by $D\times D$ must be a graph whose two projections and their sum are invertible.
+
+\sub{From row products to a length bound}
+Products of $D$ and $A$ sum to zero on $F^*$ by degree and vanishing at zero. Thus they also sum to zero on $B$. Their field span contains the monomials of exponents 1 through 30. Indeed by Frobenius the exponent set includes
+\[
+ \{u2^i+v2^j:u\in\{1,3\},\ v\in\{0,1,3,5\},\ 0\le i,j<8\}.
+\]
+This covers the stated interval without modular reduction. A nonempty $B$ of size at most 30 is impossible by the scaled Vandermonde matrix at exponents $1$ through $|B|$.
+
+If $B$ is empty the ordinary dot product on $A$ equals the product of the unique lifted evaluations at zero, by summation on $F$. Hence evaluating both halves at zero maps $S$ into an isotropic subspace of the binary symplectic plane. Choose a nonzero perpendicular direction. Put that direction on the seven nonzero points of a binary linear three-space. Every quadratic sums to zero over that three-space, so this Pauli commutes with $S$. Its weight excludes membership in $S$.
+
+This rules out $|M|>q-32$ and proves the general assertion of Theorem 1. The following two sections address the equality sets and gap for $m=8$.\done
+
+\page{6}{Rigidity at 224 sites}
+Continue with $m=8$ and $|M|\ge217$. Complete the omitted nonzero set $B$ to even size by adjoining zero only when needed. Call the result $E$ and its indicator $b$. On the full cube $b$ annihilates $J=\pair{1,D\cdot A}$, where products denote spans of pointwise products. The calculation in \texttt{rigidity.py} checks by binary elimination that $J$ contains every polynomial of degree at most three. Consequently $b$ has degree at most four by monomial orthogonality and complementary dimensions. Translating $E$ preserves these conditions and all quartic moments since translating a polynomial of degree at most four changes it by a cubic or lower.
+
+\sub{Finite pairing lemma}
+On the 28 squarefree quadratic monomials form the matrix of $\sum_x b(x)u(x)v(x)$. For $b\in J^\perp$ the image of this linear map has dimension 18. Binary elimination followed by Gray-code enumeration of its image gives
+\begin{center}
+\begin{tabular}{@{}lrrrrrrr@{}}\toprule
+Rank $R$&0&12&20&22&24&26&28\\\midrule
+Count&1&3&7,735&19,125&81,940&109,140&44,200\\\bottomrule
+\end{tabular}
+\end{center}
+In the three rank-12 cases $D$ is in the radical of the pairing on $Q$. The checker tests the products $D\cdot Q$ against representatives and verifies that adding them to $J$ and the quartic products leaves the joint rank 163 unchanged. Thus the kernel introduces no exceptions.
+
+Let $e$ be the radical dimension of $Q$ restricted to $E$ with its ordinary dot product. Affine functions belong to the radical, so the restricted space has dimension $R+e$ and $2e+R\le |E|$.
+
+For $|E|=32$ translate to contain zero. If $E$ is not a five-space its span has dimension at least six. Hence $e\ge7$ and $R\le18$. For rank 12, $e\le10$. But $D$ on $E$ has rank at least ten. Append parity to the 32 columns of $D$. There is no dependence of size at most five by parity and Vandermonde on nonzero points. If the old rank were at most nine, at most 512 odd syndromes would exist. Triples avoid the 32 singleton syndromes and equal-syndrome triples are pairwise disjoint. This would require $\binom{32}{3}\le480\cdot10$, false. The independent constant now gives $e\ge11$.
+
+At rank zero $b$ annihilates all quartics, hence has degree at most three. A nontrivial hyperplane cut has at least 16 points on each side by the degree bound. Every nonconstant linear form on the span bisects $E$, so Fourier inversion gives the whole span. This proves rigidity. At 224 sites $E$ already contains zero.
+
+\page{7}{The seven excluded lengths}
+At 223 sites the 32 omitted nonzero points form an affine five-flat by Section 6. All products of two quadratics sum to zero there. Thus the dot product on $A$ is again evaluation at zero as in Section 5. A three-space avoiding these omissions exists by Section 3. The same weight-seven contradiction applies.
+
+For 217 through 222 sites, $w=|E|\in\{34,36,38\}$. Write $\dd_a b(x)=b(x+a)+b(x)$. Counting ordered pairs across the cut gives
+\[
+ \sum_a\wt(\dd_a b)=2w(256-w)\le16568.
+\]
+A quadratic of polar rank $r$ has weight at least $128-128/2^{r/2}$. Indeed squaring its signed sum and grouping by differences leaves only differences in the polar radical, giving absolute sum at most $256/2^{r/2}$.
+
+\sub{Zero pairing}
+Here $b$ is cubic or lower. Every affine derivative vanishes since its weight is at most $2w\le76$. Each quadratic derivative has polar rank at most two since rank four would require 96 ones. If the cubic part vanishes $b$ is constant, impossible. Otherwise take three vectors giving value one for the alternating third difference. Adjust a complementary basis by these three vectors to clear all coefficients with two indices among the three. Contracting with each of the three then gives a rank-two block plus a complementary block, so the latter vanishes. Contracting with the first vector plus any complementary vector likewise kills the remaining complementary three-form. Thus all five complementary directions have affine, hence zero, derivatives. This forces $32\mid w$, impossible.
+
+\sub{Nonzero pairing}
+Translate to contain zero. A support confined to a hyperplane has zero pairing, checked by adjoining the outside unit constraints to $J$ for the low-bit hyperplane. Field scaling preserves $J$ and is transitive on nonzero linear functionals. Thus $e\ge9$ and $R\le20$. Only ranks 12 and 20 remain. Representatives with the same pairing differ by degree at most three.
+
+For each of the three rank-12 classes, \texttt{gap.py} restricts $\dd_1 b$ to a six-space. Exhausting $2^{21}$ linear and quadratic choices and both constants gives minimum weight 18. All four cosets have the same cubic part. Scaling permutes the three classes, so each nonzero derivative has weight at least 72. Their sum is at least 18,360.
+
+\page{8}{Derivative enumeration and affine checks}
+\sub{Completing the gap computation}
+The 7,735 rank-20 classes form 51 orbits under field scaling. For each representative and each $a\ne0$, put $g=\dd_a b$. For every $h$, the polar rank $r_h$ of $\dd_h g$ is computed from the matrix of fourth differences of $b$ in directions $a,h,e_i,e_j$. It is independent of the representative within the pairing class. Therefore
+\[
+ 2\wt(g)(256-\wt(g))\ \ge\ \sum_h (128-128/2^{r_h/2}).
+\]
+The weight of $g$ is divisible by four. It has period $a$ and descends to a cubic on seven variables of even weight. For each $a$ take the smallest multiple of four in $[0,128]$ meeting the inequality. Sum over $a$ and minimize over the 51 representatives. The result from \texttt{gap.py} is 16,908, a contradiction. This finishes Theorem 1.\done
+
+\sub{Reducing Theorem 2 to a four-flat}
+Let the nonempty deleted set have size $w<24$. Commutation with $L$ in each half and the projection condition imply that all products of affine rows with $1,[x],[x^3],[x^5]$ sum to zero on the retained set and hence on the deleted set. These span the cubics and lower degrees. In the scalar extension each triple of bit positions on an eight-cycle contains two at cyclic distance one or two. Frobenius conjugates of $x^3,x^5$ provide that pair, and a conjugate of $x$ provides the third position. Lower weights follow from affine products. Thus the deleted indicator has degree at most four.
+
+Restrict to its affine hull of dimension $h$. The indicator factors as the product of $8-h$ fixed-coordinate indicators times the restricted polynomial, which therefore has degree at most $h-4$. If the support does not fill its hull, take a largest empty affine subspace there, of codimension $k\ge2$ since an empty hyperplane contradicts spanning. Each other parallel coset meets the support, since together with the empty subspace it forms a larger flat. On that union of dimension $h-k+1$ the degree bound gives at least $2^{5-k}$ points. Hence
+\[
+ w\ge(2^k-1)2^{5-k}\ge24.
+\]
+This contradiction forces the support to fill its hull. Its size is at least 16 by degree and below 24, so the deleted set is an affine four-flat.
+
+\page{9}{An obstruction from two alternating forms}
+\textbf{Proposition.} For any $m\ge7$, delete an affine four-flat $P$ from the binary $m$-cube. No isotropic stabilizer contained in the restrictions of $Q\times Q$ to the remainder can have distance at least eight. This statement needs no affine check or projection hypothesis.
+
+Each check half has a unique quadratic lift since a nonzero quadratic has restricted weight at least $2^{m-2}-16\ge16$. The dot product on retained sites equals the dot product on $P$ by degree. In affine coordinates on $P$, send a quadratic to its six squarefree degree-two coefficients. Only products of complementary pairs contribute to a sum over $P$. Thus the dot product factors through the invertible six-dimensional permutation matrix interchanging complementary pairs.
+
+The image of $S$ on the two coefficient blocks is isotropic for the induced nondegenerate alternating form in dimension twelve. It has dimension at most six. Now take its annihilator $K$ for the ordinary response
+\[
+ ((a,b),(p,q'))\longmapsto a\cdot q'+b\cdot p .
+\]
+Then $\dim K\ge6$. Define the Pfaffian $P_2(a)=a_{12}a_{34}+a_{13}a_{24}+a_{14}a_{23}$. The product
+\[
+ (1+P_2(a))(1+P_2(b))
+\]
+has degree at most four on $K$ and thus sums to zero in $\B$. It equals one at zero. There is a nonzero pair in $K$ with both Pfaffians zero.
+
+A nonzero six-vector of zero Pfaffian corresponds to an alternating four-by-four matrix of rank two, hence has coordinates $u_iv_j+u_jv_i$ for independent directions $u,v$. The small check in \texttt{pfaffian.py} also identifies these 35 vectors directly. In a retained parallel coset realize each such component by its four-point plane through one common base point. A zero component uses the empty support. The union has positive size at most seven.
+
+A quadratic sums over each plane to the dot product of its six coefficients with the corresponding six-vector. Translation of the base point preserves this sum. Thus the resulting Pauli commutes with the checks by the definition of $K$. The restricted weight bound excludes membership in $S$. This proves the proposition and the upper bound of Theorem 2. The next section gives its equality certificate.\done
+
+\page{10}{A test for 40 and 42 checks}
+Use the blocks of Section 2 with $D$ replaced by $D'$ containing $L$, and $V$ chosen so that $\pair{D',V}$ contains $A$. Verify independence, isotropy and $T^2=T+I$ directly. Thus $T^3=I$ and $T,I+T$ are invertible. The three syndromes of $a,b,a+b$ on $V$ for a commuting Pauli are $v,Tv,T^2v$. If one word vanishes, the argument using $A$ applies even with a zero site.
+
+Otherwise the three weights are even and at least four since the affine columns are distinct and have constant bit one. A union of size at most seven would force at least two of the three weights to be four. Let $W$ be the $V$-syndromes of weight-four words annihilating $D'$. It suffices that
+\[
+ W\cap T(W)=\varnothing ,
+\]
+since any two positions in the cyclic triple are consecutive in some order. Such four-sets are affine planes with vertices $s,s+p,s+q,s+p+q$. A quadratic sums on them to its polar form on $p,q$. Thus it suffices to test all distinct nonzero directions $p,q$, even on the full cube. An independent checker uses only the binary matrices, grouping pairs by equal $D'$ syndrome and testing pair and triple injectivity on the full rows.
+
+\sub{A 40-row example}
+In the byte basis of Section 4 take $D'$ to be $L$ plus six components of $c=x^3$, namely $c_j+(58)_jc_5$ for $j=1,2,3,4,6,7$, low bit first. Use $V=(c_0,c_5,[x^5])$. The ten rows of $T$, written as decimal masks with the first column least significant, are
+\[
+ 2,\ 3,\ 933,\ 886,\ 922,\ 867,\ 605,\ 281,\ 375,\ 779 .
+\]
+The full cube gives $|W|=111$ with the required disjointness. The supplied commuting restrictions have 40 independent rows and weight-eight witnesses for every even length from 130 through 200, and 204, 208 and 224. The full code has parameters $\co{256,216,8}$.
+
+\sub{A 42-row example}
+For $D'=L$, let the 24 quadratic rows $V$ include $[x^3],[x^5]$. The file \texttt{gaps/r42/232.json} gives the mask, evaluations and coupling. There are 10,795 syndrome values and the same test succeeds. Its eight-site witness proves equality in Theorem 2. Further lengths are 218, 220, 222, 224, 226 and 228.
+
+\page{11}{Two inequivalent codes at length 256}
+The checks of Section 10 are linear over $\F_4$ in the basis $1,\omega$ with $\omega^2=\omega+1$. Indeed $(a,b)\mapsto(b,a+b)$ preserves the separate blocks and maps the coupled block into itself since $T^2=T+I$. Symplectic isotropy then gives Hermitian self-orthogonality by testing the trace pairing also on scalar multiples.
+
+\sub{A cyclic parent and a different shortening}
+Start with the cyclic $[341,321,8]_4$ generator listed by Grassl [4]. The consecutive shortening in that reference gives classical parameters. The following choice of sites also makes the checks commute.
+
+Let $z$ be the residue of $X$ modulo $X^{10}+X^3+1$, $\beta=z^3$ of order 341, and $\omega=z^{341}$. Use relative trace $\tr$ to $\F_4$. Let $R$ be the 20 exponents of the roots $\beta^r$ of that generator, reproduced in \texttt{latecheck/verify.py}. Retain exactly
+\[
+ 0\le i<341\quad\text{with}\quad \tr(\beta^{-5i})\ne0 .
+\]
+These powers represent the scalar classes modulo $\F_4^*$ since both 5 and 3 are coprime to 341. The trace kernel has 255 nonzero elements, so 85 classes are omitted.
+
+For one $r$ per orbit under multiplication by four take rows $\tr(z^j\beta^{ri})$ for $0\le j<5$, and their $\omega$ multiples, splitting coordinates into binary pairs. The mask indicator is $\tr(\beta^{-5i})^3$. Its frequencies are among $-5(4^a+2\cdot4^b)$ for $0\le a,b<5$. None has negative in $R+2R$ modulo 341, as tested directly. Summation of powers of $\beta$ gives the required Hermitian orthogonality. Rank 40, exact distance eight and purity were also checked directly in binary, independently of the table's distance claim.
+
+\sub{An invariant}
+For each pair of rows $(a,b),(c,d)$ form $a d+b c$ coordinatewise. The common binary kernel of these rows consists of masks preserving commutation. Its dimension is invariant under changing generators by bilinearity, permuting sites and applying a symplectic map at each site [3]. The constraint ranks are 154 for the affine code and 181 for the trace mask. The dimensions $102$ and $75$ therefore distinguish the codes under those operations. This argument makes no claim about arbitrary unitary equivalence.
+
+\page{12}{Other lengths and a rank-loss criterion}
+\sub{The larger certificate collection}
+The earlier search in \texttt{base} gives a pure 41-check example for each length 140 through 215 and at 224. It also gives 42-check examples at 216 and 223. These use the block argument of Section 2 with a basis of $D$ and extra rows $V$ such that $\pair{D,V}$ contains $A$. The extra rows can go beyond $A$. The verifier tests $D\perp\pair{D,V}$ and symmetry of $T VV^t$ as well as invertibility of $T,I+T$. This uses the coupling criterion of Galindo, Hernando and Sastriques-Guardiola [2]. Choosing sites before solving for $T$ differs from restricting a fixed stabilizer as in [5].
+
+\sub{When can restricting the rows of $A$ lower their rank?}
+Suppose $M\subseteq\F_{256}^*$, $|M|\ge130$, $D\perp A$ on $M$ and some nonzero full-field row $f\in A$ vanishes on $M$. Then $M$ is exactly its nonzero-site zero set, the relation is unique, and the possible lengths are
+\[
+ 135,\ 136,\ 143,\ 144,\ 159,\ 160.
+\]
+To prove this, write $f=e+\tr(ax+bx^3+cx^5)$ with absolute trace. If $(b,c)\ne(0,0)$, radical directions $z$ for its polar form satisfy
+\[
+ c^4 z^{16}+b^4 z^8+b^2 z^2+c z=0 .
+\]
+Indeed the coefficient paired against $x$ in the trace of the polar form is $b z^2+(bz)^{128}+c z^4+(cz)^{64}$. Take its fourth power. The radical has dimension at most four and polar rank is even. The signed sum squared is either zero or 256 times the radical size, by summing the linear sign on that radical. The possible full-field zero counts above 130 are 136, 144 and 160. The nonconstant affine case has 128 zeros.
+
+The zero set on nonzero sites also annihilates $D\cdot A$ by multiplication by $1+f$ and degree at most six, with no contribution at zero. Its difference from $M$ has size at most 30. Section 5 forces this difference to be empty. Uniqueness follows by independence on $F^*$. The six masks are checked in \texttt{base/target143/lengths.py}. The 40-check examples at 135 and 143 use a further row beyond $A$. This rank-loss argument gives no obstruction for general codes at 145 or 147.
+
+\page{13}{Comparison and corrected attribution}
+\sub{An earlier comparison}
+My first report [5] compared seven constructions with a 4 November 2026 table snapshot. I missed two public sources. Zeel Patel [6] already supplied all seven parameter sets. Steven Joseph Johnson [7] supplied larger dimensions at all seven lengths. I verified the indicated matrices independently of the authors' reported distance checks. The snapshot comparison remains true. It does not support a claim of priority. The fixed puncture calculation in [5] concerns specific matrices and is separate from these comparisons.
+
+\begin{center}
+\begin{tabular}{@{}lrrrrrrr@{}}\toprule
+Length &146&149&153&155&157&161&163\\\midrule
+Report [5] and Patel &105&107&111&113&115&119&121\\
+Johnson &106&109&113&115&117&121&123\\\bottomrule
+\end{tabular}
+\end{center}
+Johnson also gives $\co{145,105,8}$ and $\co{147,107,8}$. At 217 and 219 sites the same manifest lists $k=175,176$ respectively, the latter by lengthening. At 221 sites the snapshot already lists $k=177$. Appending a fixed qubit to the 220-site construction here gives $k=178$ at 221 without purity.
+
+\sub{A dated comparison of stabilizer dimensions}
+The 30 December 2026 numerical extract combines table entries, papers and public data including [6--10]. For each source triple $(n,k,d)$ with $d\ge8$ the comparison grants $(n-d+8,k+d-8,8)$ and closes under lengthening and direct sums, including zero-logical components. This grants the stronger pure puncturing rule even when purity is uncertain. It can overestimate the comparison. Missing sources and other propagation methods can underestimate it. Lengthening by fixed sites does not preserve purity.
+
+\begin{center}
+\begin{tabular}{@{}lrrrrrrrr@{}}\toprule
+Length &172&194&212&216&220&224&232&256\\\midrule
+Comparison &131&152&167&171&176&182&187&215\\
+Explicit here &132&154&171&174&178&184&190&216\\\bottomrule
+\end{tabular}
+\end{center}
+Of 95 lengths with explicit certificates, 40 surpass this particular comparison. This supersedes the preliminary search count. The list is incomplete, especially for unindexed releases, and the entries are not all independently certified.
+
+At 256 sites Grassl and R{\"o}tteler [11] already give a \emph{nonadditive} distance-eight code of dimension $2^{217}$. Its dimension exceeds both stabilizers in Section 11. The restricted converse and the distinction between constructions are the main questions here.
+
+\page{14}{Reproduction and references}
+\sub{How to audit the claims}
+Run \texttt{python -B replay.py} from the extracted archive using a 64-bit Python interpreter with assertions enabled and a Rust compiler. The algebraic checks reconstruct ranks, commutation, field power rows and logical witnesses. For other matrices the Rust check enumerates distinct syndromes through weight three and tests all weight-four errors confined to either half of the sites against that ball. Any weight-seven error has at least four sites in one half. An error of weight at most six splits into two errors of weight at most three. Thus the two tests exclude every nonzero commuting error below weight eight. An explicit commuting word outside the row space supplies equality.
+
+The files \texttt{ref224/directions.py}, \texttt{rigidity.py} and \texttt{gap.py} contain the finite steps in Sections 4, 6 and 7. \texttt{Support.lean} separately checks the weight identity and conditional inequalities. It does not formalize the finite computations or the full theorems. AI tools assisted with discovery, verification and writing. Independent implementations and internal reviews do not constitute external peer review.
+
+\sub{Sources and data}
+{\small
+[1] A. M. Steane, \src{https://arxiv.org/abs/quant-ph/9802061}{Enlargement of Calderbank-Shor-Steane quantum codes}, IEEE Transactions on Information Theory 45 (1999), 2492--2495.
+
+[2] C. Galindo, F. Hernando and R. Sastriques-Guardiola, \src{https://arxiv.org/abs/2612.11065}{arXiv:2612.11065}, especially Theorems 2.2 and 3.16 on the enlarged construction.
+
+[3] E. M. Rains, \src{https://arxiv.org/abs/quant-ph/9703048}{Nonbinary quantum codes}, puncture codes.
+
+[4] M. Grassl, \src{https://www.codetables.de/BKLC/BKLC.php?q=4&n=256&k=236}{classical quaternary table, length 256 and dimension 236}, cyclic generator entry dated 23 December 2019. See also the \src{https://www.codetables.de/QECC/}{quantum tables}.
+
+[5] MrBentheBuilder, \src{https://doi.org/10.5281/zenodo.25809084}{Seven binary stabilizer codes of distance eight and a puncture code of dimension 76}, Zenodo, 2026.
+
+[6] Z. Patel, \src{https://gist.github.com/Kapersky1337/7019c76cf7cbe199646edfe8afd482f6/4f4e7018ce74b3a7b1c453e318af85996de9a77e}{Repairing a quantum code without adding a check}, note dated 13 December 2026.
+
+[7] S. J. Johnson, \src{https://github.com/stevej52/possibly-new-qubit-stabilizer-codes/blob/33308b1c9ac307da85959e26bffdacc83adb4a99/codes.csv}{Possibly new qubit stabilizer codes}, manifest, 29 December 2026. See also the \src{https://github.com/stevej52/qubit-stabilizer-code-map}{code map} and \src{https://github.com/stevej52/qubit-code-table-existence-bounds}{existence bounds}.
+
+[8] M. A. Girard, \src{https://github.com/MarinAndreGirard/qubit-stabilizer-codes-2026}{qubit stabilizer data and table snapshot}. Predictions excluded.
+
+[9] D. Demin, \src{https://doi.org/10.5281/zenodo.25069087}{77-code release}, version 1, 10 December 2026.
+
+[10] M. D. Stapleton, \src{https://github.com/drakestapleton/omega-qecc}{omega-qecc}. Further sources include \src{https://arxiv.org/abs/2607.12242}{Lu et al.}, the \src{https://qecchallenge.com/codes/_index.json}{QEC Challenge index}, \src{https://github.com/kingsgold/quantum-codes-distance-records}{Z. Li} and \src{https://zenodo.org/records/25647439}{A. Turgut}.
+
+[11] M. Grassl and M. R{\"o}tteler, \src{https://arxiv.org/abs/0801.2150}{Quantum Goethals-Preparata Codes}, p.\ 5, 2008.
+}
+\end{document}

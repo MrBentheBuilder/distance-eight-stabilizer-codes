@@ -1,0 +1,86 @@
+[
+ {
+  "n": 143,
+  "witness": "Y10 Z33 Z63 Y72 X79 Y105 X113 X123",
+  "url": "https://raw.githubusercontent.com/stevej52/possibly-new-qubit-stabilizer-codes/33308b1c9ac307da85959e26bffdacc83adb4a99/codes/code_143_103_8.txt",
+  "bytes": 5760,
+  "sha256": "3ed3906d133884875f851c76debe856b3e6ec2c01f88f3463971fb1202ad556e"
+ },
+ {
+  "n": 145,
+  "witness": "X11 X36 X44 Y46 Z87 Z109 Z114 X134",
+  "url": "https://raw.githubusercontent.com/stevej52/possibly-new-qubit-stabilizer-codes/33308b1c9ac307da85959e26bffdacc83adb4a99/codes/code_145_105_8.txt",
+  "bytes": 5840,
+  "sha256": "0253ed957bf4d406a62b1bea3aaf59d8a8d257cd4cfb31fe67cf14ef493605bb"
+ },
+ {
+  "n": 146,
+  "witness": "Y4 X25 Y46 X51 Z112 Y113 Z127 X133",
+  "url": "https://raw.githubusercontent.com/stevej52/possibly-new-qubit-stabilizer-codes/33308b1c9ac307da85959e26bffdacc83adb4a99/codes/code_146_106_8.txt",
+  "bytes": 5880,
+  "sha256": "2812687071df59dc19fbfe44f8b11a529ab5c71cfc62db817c7885e431221f83"
+ },
+ {
+  "n": 147,
+  "witness": "Z11 X20 X38 Z93 X122 Y135 X141 Y143",
+  "url": "https://raw.githubusercontent.com/stevej52/possibly-new-qubit-stabilizer-codes/33308b1c9ac307da85959e26bffdacc83adb4a99/codes/code_147_107_8.txt",
+  "bytes": 5920,
+  "sha256": "742f6d2cb4dc886597799e437ad4a1670b5c676f34b7d0a48d69a8e064f2e97e"
+ },
+ {
+  "n": 149,
+  "witness": "X38 Z55 Z94 X95 Z115 X123 X129 Z139",
+  "url": "https://raw.githubusercontent.com/stevej52/possibly-new-qubit-stabilizer-codes/33308b1c9ac307da85959e26bffdacc83adb4a99/codes/code_149_109_8.txt",
+  "bytes": 6000,
+  "sha256": "7289e05fcee9b32f038e349ffaf4b9ddc2a41d1bfb30504b45d4ebab2b6c14a4"
+ },
+ {
+  "n": 153,
+  "witness": "X27 X38 Y76 Z81 X85 Y109 X111 Z146",
+  "url": "https://raw.githubusercontent.com/stevej52/possibly-new-qubit-stabilizer-codes/33308b1c9ac307da85959e26bffdacc83adb4a99/codes/code_153_113_8.txt",
+  "bytes": 6160,
+  "sha256": "cccce5f4219af3328de2cb4b4902bfb80ce801a29398f73ee1a42d84e38d5c8d"
+ },
+ {
+  "n": 155,
+  "witness": "Z2 Y33 X45 X77 X94 X119 Y120 Y130",
+  "url": "https://raw.githubusercontent.com/stevej52/possibly-new-qubit-stabilizer-codes/33308b1c9ac307da85959e26bffdacc83adb4a99/codes/code_155_115_8.txt",
+  "bytes": 6240,
+  "sha256": "367632b0ca27b7f738dd7bd7d4c0dbdab7dfb5c96e59f89370380a552a92c295"
+ },
+ {
+  "n": 157,
+  "witness": "X13 Z21 X45 Y52 X69 X75 Y83 Z95",
+  "url": "https://raw.githubusercontent.com/stevej52/possibly-new-qubit-stabilizer-codes/33308b1c9ac307da85959e26bffdacc83adb4a99/codes/code_157_117_8.txt",
+  "bytes": 6320,
+  "sha256": "63e14801dfe1ef0a60bdd9cf3d3de61a51a40cba7ed436712f3574823f2aa283"
+ },
+ {
+  "n": 161,
+  "witness": "X36 Z55 Z89 Y109 Z124 Z134 Z149 X156",
+  "url": "https://raw.githubusercontent.com/stevej52/possibly-new-qubit-stabilizer-codes/33308b1c9ac307da85959e26bffdacc83adb4a99/codes/code_161_121_8.txt",
+  "bytes": 6480,
+  "sha256": "c7bded9a45d295bb1cb8eda7c2c3fca142ea1bcaac121031a459596e90012f9c"
+ },
+ {
+  "n": 163,
+  "witness": "Z1 X54 Y62 Z75 Y125 Z138 Y143 Z149",
+  "url": "https://raw.githubusercontent.com/stevej52/possibly-new-qubit-stabilizer-codes/33308b1c9ac307da85959e26bffdacc83adb4a99/codes/code_163_123_8.txt",
+  "bytes": 6560,
+  "sha256": "750089cc7a773f65254fd91b24228fd9b7923a371e098a44d62176917c87626f"
+ },
+ {
+  "n": 171,
+  "witness": "Y24 Z32 Y72 Z90 X97 Z129 X151 Z152",
+  "url": "https://raw.githubusercontent.com/stevej52/possibly-new-qubit-stabilizer-codes/33308b1c9ac307da85959e26bffdacc83adb4a99/codes/code_171_131_8.txt",
+  "bytes": 6880,
+  "sha256": "992cfc900890f6813d8944ea7c00b05e2810d0fe8a038eca93725d85b7a8062e"
+ },
+ {
+  "n": 255,
+  "witness": "Z12 X41 Y118 Z119 Z121 X129 X143 X165",
+  "url": "https://raw.githubusercontent.com/stevej52/possibly-new-qubit-stabilizer-codes/33308b1c9ac307da85959e26bffdacc83adb4a99/codes/code_255_215_8.txt",
+  "bytes": 10240,
+  "sha256": "1360324f06ee6086fbda302a4a3f586c81bd8111c933ab40d54895ba161da29b"
+ }
+]

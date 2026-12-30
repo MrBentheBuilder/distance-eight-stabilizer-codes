@@ -1,0 +1,267 @@
+{
+ "Johnson143": {
+  "bytes": 5760,
+  "sha256": "3ed3906d133884875f851c76debe856b3e6ec2c01f88f3463971fb1202ad556e",
+  "url": "https://raw.githubusercontent.com/stevej52/possibly-new-qubit-stabilizer-codes/33308b1c9ac307da85959e26bffdacc83adb4a99/codes/code_143_103_8.txt"
+ },
+ "Johnson145": {
+  "bytes": 5840,
+  "sha256": "0253ed957bf4d406a62b1bea3aaf59d8a8d257cd4cfb31fe67cf14ef493605bb",
+  "url": "https://raw.githubusercontent.com/stevej52/possibly-new-qubit-stabilizer-codes/33308b1c9ac307da85959e26bffdacc83adb4a99/codes/code_145_105_8.txt"
+ },
+ "Johnson146": {
+  "bytes": 5880,
+  "sha256": "2812687071df59dc19fbfe44f8b11a529ab5c71cfc62db817c7885e431221f83",
+  "url": "https://raw.githubusercontent.com/stevej52/possibly-new-qubit-stabilizer-codes/33308b1c9ac307da85959e26bffdacc83adb4a99/codes/code_146_106_8.txt"
+ },
+ "Johnson147": {
+  "bytes": 5920,
+  "sha256": "742f6d2cb4dc886597799e437ad4a1670b5c676f34b7d0a48d69a8e064f2e97e",
+  "url": "https://raw.githubusercontent.com/stevej52/possibly-new-qubit-stabilizer-codes/33308b1c9ac307da85959e26bffdacc83adb4a99/codes/code_147_107_8.txt"
+ },
+ "Johnson149": {
+  "bytes": 6000,
+  "sha256": "7289e05fcee9b32f038e349ffaf4b9ddc2a41d1bfb30504b45d4ebab2b6c14a4",
+  "url": "https://raw.githubusercontent.com/stevej52/possibly-new-qubit-stabilizer-codes/33308b1c9ac307da85959e26bffdacc83adb4a99/codes/code_149_109_8.txt"
+ },
+ "Johnson153": {
+  "bytes": 6160,
+  "sha256": "cccce5f4219af3328de2cb4b4902bfb80ce801a29398f73ee1a42d84e38d5c8d",
+  "url": "https://raw.githubusercontent.com/stevej52/possibly-new-qubit-stabilizer-codes/33308b1c9ac307da85959e26bffdacc83adb4a99/codes/code_153_113_8.txt"
+ },
+ "Johnson155": {
+  "bytes": 6240,
+  "sha256": "367632b0ca27b7f738dd7bd7d4c0dbdab7dfb5c96e59f89370380a552a92c295",
+  "url": "https://raw.githubusercontent.com/stevej52/possibly-new-qubit-stabilizer-codes/33308b1c9ac307da85959e26bffdacc83adb4a99/codes/code_155_115_8.txt"
+ },
+ "Johnson157": {
+  "bytes": 6320,
+  "sha256": "63e14801dfe1ef0a60bdd9cf3d3de61a51a40cba7ed436712f3574823f2aa283",
+  "url": "https://raw.githubusercontent.com/stevej52/possibly-new-qubit-stabilizer-codes/33308b1c9ac307da85959e26bffdacc83adb4a99/codes/code_157_117_8.txt"
+ },
+ "Johnson161": {
+  "bytes": 6480,
+  "sha256": "c7bded9a45d295bb1cb8eda7c2c3fca142ea1bcaac121031a459596e90012f9c",
+  "url": "https://raw.githubusercontent.com/stevej52/possibly-new-qubit-stabilizer-codes/33308b1c9ac307da85959e26bffdacc83adb4a99/codes/code_161_121_8.txt"
+ },
+ "Johnson163": {
+  "bytes": 6560,
+  "sha256": "750089cc7a773f65254fd91b24228fd9b7923a371e098a44d62176917c87626f",
+  "url": "https://raw.githubusercontent.com/stevej52/possibly-new-qubit-stabilizer-codes/33308b1c9ac307da85959e26bffdacc83adb4a99/codes/code_163_123_8.txt"
+ },
+ "Johnson171": {
+  "bytes": 6880,
+  "sha256": "992cfc900890f6813d8944ea7c00b05e2810d0fe8a038eca93725d85b7a8062e",
+  "url": "https://raw.githubusercontent.com/stevej52/possibly-new-qubit-stabilizer-codes/33308b1c9ac307da85959e26bffdacc83adb4a99/codes/code_171_131_8.txt"
+ },
+ "Johnson255": {
+  "bytes": 10240,
+  "sha256": "1360324f06ee6086fbda302a4a3f586c81bd8111c933ab40d54895ba161da29b",
+  "url": "https://raw.githubusercontent.com/stevej52/possibly-new-qubit-stabilizer-codes/33308b1c9ac307da85959e26bffdacc83adb4a99/codes/code_255_215_8.txt"
+ },
+ "arxiv": {
+  "bytes": 231711,
+  "sha256": "c0ca0066fbb6d8387ef53d1f01a070e6a2617d5c3430e0629a38cb549f61d629",
+  "url": "https://export.arxiv.org/api/query?search_query=all%3A%22Steane%22%20AND%20all%3A%22codes%22&sortBy=submittedDate&sortOrder=descending&max_results=100"
+ },
+ "bk": {
+  "bytes": 2898,
+  "sha256": "60f4b50eeff3affb7b08d3f7e4ce00437c81328b60124e19d0fa0ae0e9c8139e",
+  "url": "https://www.codetables.de/BKLC/BKLC.php?q=4&n=256&k=236"
+ },
+ "commitJ": {
+  "bytes": 7785,
+  "sha256": "cda3854e4ff65c9b2a8b031a26f8bc2b6d2bb992e988b11a990907f3750fca39",
+  "url": "https://api.github.com/repos/stevej52/possibly-new-qubit-stabilizer-codes/commits/33308b1c9ac307da85959e26bffdacc83adb4a99"
+ },
+ "data_drakestapleton_omega-qecc_beaten_162_codetables.csv": {
+  "bytes": 13979,
+  "sha256": "0fa21dec74aab67744b6d6d9f58dd09076dd4d4548e58d9700a5fe535d693cb0",
+  "url": "https://raw.githubusercontent.com/drakestapleton/omega-qecc/4a5f1ac099946c748ae5abdb1750c928162d56df/experiments/upstream_submissions/codetables_qecc/beaten_162_codetables.csv"
+ },
+ "data_stevej52_derived-qubit-stabilizer-codes_codes.csv": {
+  "bytes": 832141,
+  "sha256": "4e73b5d13ac0fa8686d678d707dfcdc74a05a0607ce0d615f56fefbf2d544446",
+  "url": "https://raw.githubusercontent.com/stevej52/derived-qubit-stabilizer-codes/86a3f905bab08ecaab864040fb8cec1f84c4fc8b/codes.csv"
+ },
+ "data_stevej52_distance-four-stabilizer-codes_codes.csv": {
+  "bytes": 11207,
+  "sha256": "d42c596fd6fcc40c4c40e2aeb3d92eb9e1e662c65bdb9e784e7bb7174c1890b0",
+  "url": "https://raw.githubusercontent.com/stevej52/distance-four-stabilizer-codes/f9cca32b5160e57170d183736fc11f62ecf96342/codes.csv"
+ },
+ "data_stevej52_new-qubit-stabilizer-codes_codes.csv": {
+  "bytes": 4246,
+  "sha256": "8f3fc4e0653a4bc7c760c5796b76d336069e83b7cb675449990bade052823f95",
+  "url": "https://raw.githubusercontent.com/stevej52/new-qubit-stabilizer-codes/30c4f98456d63a072cbb021d498134f4dfd6179e/codes.csv"
+ },
+ "data_stevej52_possibly-new-qubit-stabilizer-codes_codes.csv": {
+  "bytes": 185919,
+  "sha256": "bd23a7f5409e9caec81cbe01606eb7c4f8bb112d31c88dd7b39a36f841614cb9",
+  "url": "https://raw.githubusercontent.com/stevej52/possibly-new-qubit-stabilizer-codes/33308b1c9ac307da85959e26bffdacc83adb4a99/codes.csv"
+ },
+ "data_stevej52_qubit-code-table-existence-bounds_all-cells-proven-d.csv": {
+  "bytes": 2513500,
+  "sha256": "6942293365f98b2ec71053de5ced90e180d1f4a803acbc8b69477d470cd03a09",
+  "url": "https://raw.githubusercontent.com/stevej52/qubit-code-table-existence-bounds/496361381c649cfba1906f92493cd725d1517857/data/all-cells-proven-d.csv"
+ },
+ "data_stevej52_qubit-stabilizer-code-map_places.csv": {
+  "bytes": 4254171,
+  "sha256": "6a2a55003eed54585f42015513f64047cdeb9b441db3123c0033cceef98b415b",
+  "url": "https://raw.githubusercontent.com/stevej52/qubit-stabilizer-code-map/2bd5eff76e0cba4abd4ee7cc168d97c3231a26cb/data/places.csv"
+ },
+ "data_stevej52_qubit-stabilizer-code-map_searches.csv": {
+  "bytes": 277623,
+  "sha256": "b024c67fdd1ed8007334fc85276f253368a9b1feed3e00c9bb3db1987df98b74",
+  "url": "https://raw.githubusercontent.com/stevej52/qubit-stabilizer-code-map/2bd5eff76e0cba4abd4ee7cc168d97c3231a26cb/data/searches.csv"
+ },
+ "data_stevej52_qubit-stabilizer-code-map_sources.csv": {
+  "bytes": 3661,
+  "sha256": "607cf626820c4fed2a31ec232d0a61b37cf69e576541f1c9f370b14dbbc40b43",
+  "url": "https://raw.githubusercontent.com/stevej52/qubit-stabilizer-code-map/2bd5eff76e0cba4abd4ee7cc168d97c3231a26cb/data/sources.csv"
+ },
+ "datacite": {
+  "bytes": 335248,
+  "sha256": "8d1d8654f5160a59713daf51ffb15d2f16767c2cdf07d1c61378e2d07e625e20",
+  "url": "https://api.datacite.org/dois?query=titles.title:%22stabilizer%20codes%22&page%5Bsize%5D=100&sort=-created"
+ },
+ "demin": {
+  "bytes": 4998,
+  "sha256": "f15d670194c68afbc33c692b0e95138f8bae306bcfb318af1eb3577b7b9caa35",
+  "url": "https://zenodo.org/api/records/25069087/versions/latest"
+ },
+ "gh_drakestapleton_omega-principia": {
+  "bytes": 511783,
+  "sha256": "35129b704f36f1e633ecdcb14f6a3b57304bb6e75c9738fa1de2c1b6a958245c",
+  "url": "https://raw.githubusercontent.com/drakestapleton/omega-principia/main/README.md"
+ },
+ "gh_drakestapleton_omega-qecc": {
+  "bytes": 11776,
+  "sha256": "40e645c343b677476a4905b9f7727aafc7624eab03b56c74f7eaa94cd2a6ec5a",
+  "url": "https://raw.githubusercontent.com/drakestapleton/omega-qecc/main/README.md"
+ },
+ "gh_kingsgold_quantum-codes-distance-records": {
+  "bytes": 4161,
+  "sha256": "9803b4881db08a1e76d9e713a307d3259a2198638e9b3a4d34e8bb1d83af0fbc",
+  "url": "https://raw.githubusercontent.com/kingsgold/quantum-codes-distance-records/main/README.md"
+ },
+ "girard": {
+  "bytes": 54072,
+  "sha256": "c56dc6bb22fae71e3c4cce9f84ba486264bee1519fb76eadebcc6021babf68df",
+  "url": "https://raw.githubusercontent.com/MarinAndreGirard/qubit-stabilizer-codes-2026/main/codes/codes.csv"
+ },
+ "github": {
+  "bytes": 16995,
+  "sha256": "c7149f783afcc9006d911a4d659aa413243a71613cb5cd9157515cda54e7f495",
+  "url": "https://api.github.com/search/repositories?q=stabilizer+codes+grassl&per_page=100"
+ },
+ "github2": {
+  "bytes": 96994,
+  "sha256": "d0c7eba4760fae497081824f8c71ab1af61828fd2ac98b32c061e92491710b3a",
+  "url": "https://api.github.com/search/repositories?q=quantum+codes+codetables&per_page=100"
+ },
+ "grass146": {
+  "bytes": 25897,
+  "sha256": "b50f31fbf7dede2b0e36eeb8413a00dd8631057b880c98031d48fc88235b2b79",
+  "url": "https://www.codetables.de/QECC.php?q=4&n=146&k=106"
+ },
+ "grass224": {
+  "bytes": 37997,
+  "sha256": "2099f56cc809900910791ed57bbfd5622c9b8083389c90b4cf99722b2ad0276c",
+  "url": "https://www.codetables.de/QECC.php?q=4&n=224&k=184"
+ },
+ "grass256": {
+  "bytes": 42974,
+  "sha256": "e7cdd70b8878a26ebeda27086f24e0f1c2cfc3fe752a101e6959953461d3ed32",
+  "url": "https://www.codetables.de/QECC.php?q=4&n=256&k=216"
+ },
+ "jRepo": {
+  "bytes": 6375,
+  "sha256": "629fd39b5b0ae952313b53ffe8e8e14185a93afe61edd155b1bb4af5495dc1a5",
+  "url": "https://api.github.com/repos/stevej52/possibly-new-qubit-stabilizer-codes"
+ },
+ "lastsearch0": {
+  "bytes": 4914,
+  "sha256": "5042b5f8860099216fe352d8809d7ae6d717d781213b9b093a6d50789ba00656",
+  "url": "https://api.github.com/search/repositories?q=%22256%2C216%2C8%22+in:readme&per_page=100"
+ },
+ "lastsearch1": {
+  "bytes": 23445,
+  "sha256": "810c9e74030951d6691ee14e24864548e37293a5f076a3ee4378cadd18f447f0",
+  "url": "https://api.github.com/search/repositories?q=%22puncture+code%22+%22Steane%22+in:readme&per_page=100"
+ },
+ "lastsearch2": {
+  "bytes": 55,
+  "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+  "url": "https://api.github.com/search/repositories?q=%22224%2C184%2C8%22+in:readme&per_page=100"
+ },
+ "late_alwittihakam-cyber": {
+  "bytes": 2942,
+  "sha256": "43ddc5308cbedff0f872ad94a87a5851512f3954db35fa51a304e6d2086addb8",
+  "url": "https://raw.githubusercontent.com/alwittihakam-cyber/quantum-codes/HEAD/README.md"
+ },
+ "late_xccElephant": {
+  "bytes": 7180,
+  "sha256": "b6e02b12e7e12bfbf8c73fcdf4e3fd67a566ad2c2b2ecb8cdad4e9a67808588b",
+  "url": "https://raw.githubusercontent.com/xccElephant/odd-n-binary-quantum-codes/HEAD/README.md"
+ },
+ "li": {
+  "bytes": 128914,
+  "sha256": "e01258584a282da6eb098271eb25c1303fabd330f137c50dc276acfd1cbe7e42",
+  "url": "https://raw.githubusercontent.com/kingsgold/quantum-codes-distance-records/main/certificates/catalog.json"
+ },
+ "patelFinal": {
+  "bytes": 338045,
+  "sha256": "76a2083a599e46fad4609d0a3549a75ce8914141a09ae9755a468673572983f5",
+  "url": "https://api.github.com/gists/7019c76cf7cbe199646edfe8afd482f6"
+ },
+ "patel_list": {
+  "bytes": 426134,
+  "sha256": "6a7ae33cc7a614ad46059f75d16c146aa39de068bc283c64e453dba8142a35fd",
+  "url": "https://api.github.com/users/Kapersky1337/gists?per_page=100"
+ },
+ "patel_repo": {
+  "bytes": 518979,
+  "sha256": "f4eb939d4d9a85a95de2fc2fc85bddc1ba9400ed9f3ff4dd37ec79a85b5e771d",
+  "url": "https://api.github.com/users/Kapersky1337/repos?per_page=100"
+ },
+ "qa": {
+  "bytes": 235916,
+  "sha256": "f5517791927adc4ff291a7251ed1347bcbe95ae33887f54a82f9598a63743a6e",
+  "url": "https://qarena.ai/b/codetable"
+ },
+ "qec": {
+  "bytes": 1056993,
+  "sha256": "4e5767f16a4f4fe758df199f6f6579e8a48c7941742c3bfb3ef6bdfbff39dea7",
+  "url": "https://qecchallenge.com/codes/_index.json"
+ },
+ "quantavane": {
+  "bytes": 41485,
+  "sha256": "cb140de02c4fca7042170a7676d35646d710a00ce12e1688ee955ea679b034a0",
+  "url": "https://quantavane.com/achievements/quantum-codes/"
+ },
+ "search4": {
+  "bytes": 597256,
+  "sha256": "bc3b279b70eed0dcf43e7c441b67a2d6c9a82d477da98a9654191b80f79d25a3",
+  "url": "https://api.github.com/search/repositories?q=%22quantum%22+%22grassl%22+in:readme+created:%3E2026-11-01&per_page=100"
+ },
+ "search5": {
+  "bytes": 79109,
+  "sha256": "d8c8c70d412026fd57c7116e202943aa3a8c88fedc0d4eddbbd27b3627394174",
+  "url": "https://api.github.com/search/repositories?q=%22stabilizer%22+%22distance+8%22+in:readme+created:%3E2026-10-01&per_page=100"
+ },
+ "turgut": {
+  "bytes": 22764,
+  "sha256": "1d262e0933850db85b889bd776a92a5f0a9263b09e154a2a4bb7e02d50d61ccf",
+  "url": "https://zenodo.org/api/records/25647439"
+ },
+ "turgut.csv": {
+  "bytes": 21270,
+  "sha256": "b446172d3bdbdfbd3736c005104e12504d4aa5af69d9e901dda94e5ea03701c5",
+  "url": "https://zenodo.org/api/records/25647439/files/codes.csv/content"
+ },
+ "verifyhash2": {
+  "bytes": 22511,
+  "sha256": "24197f02b7e5fee9973e7ce3570e149ba9cc85fa48a0c520bb991950a55be32b",
+  "url": "https://verifyhash.com/"
+ }
+}

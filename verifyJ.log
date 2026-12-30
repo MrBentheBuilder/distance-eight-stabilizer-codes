@@ -1,0 +1,12 @@
+PASS checkedJ n=145 distinct_ball=13530676 shell=171494820 shell_ball_matches=0
+PASS checkedJ n=146 distinct_ball=13813864 shell=176325660 shell_ball_matches=0
+PASS checkedJ n=147 distinct_ball=14100976 shell=181363536 shell_ball_matches=0
+PASS checkedJ n=143 distinct_ball=12975964 shell=162034425 shell_ball_matches=0
+PASS checkedJ n=149 distinct_ball=14687080 shell=191652156 shell_ball_matches=0
+PASS checkedJ n=153 distinct_ball=15907564 shell=213536250 shell_ball_matches=0
+PASS checkedJ n=155 distinct_ball=16542376 shell=225155700 shell_ball_matches=0
+PASS checkedJ n=157 distinct_ball=17193856 shell=237243006 shell_ball_matches=0
+PASS checkedJ n=161 distinct_ball=18547684 shell=262870920 shell_ball_matches=0
+PASS checkedJ n=163 distinct_ball=19250464 shell=276436800 shell_ball_matches=0
+PASS checkedJ n=171 distinct_ball=22239064 shell=336015540 shell_ball_matches=0
+PASS checkedJ n=255 distinct_ball=74032876 shell=1701212625 shell_ball_matches=0
